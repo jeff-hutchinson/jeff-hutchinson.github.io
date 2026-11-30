@@ -42,5 +42,15 @@
     "url": "https://www.facebook.com/abovetherestconsignment/",
     "lat": 43.0507822,
     "lng": -83.5169011
+  },
+  {
+    "name": "Heavenly Sweets Coffee & Pastries",
+    "street": "143 N Almont Ave",
+    "city": "Imlay City",
+    "state": "MI",
+    "zip": "48444",
+    "url": "https://www.facebook.com/profile.php?id=61554323827699",
+    "lat": 43.0252293,
+    "lng": -83.0803407
   }
 ]
