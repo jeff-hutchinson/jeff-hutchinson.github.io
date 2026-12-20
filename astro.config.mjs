@@ -2,23 +2,25 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 const squareUrl = 'https://laurievillefarms.square.site/';
+const squareWoodenwareUrl = 'https://laurievillefarms.square.site/shop/woodenware/ZA3PM33XWHWGL72MYEZYU3JL';
+const squareHoneyUrl = 'https://laurievillefarms.square.site/shop/honey/W7XJ6ANVQQLBF4KMLZMWARF4';
 
 const legacyProductRedirects = {
   '/products/': squareUrl,
-  '/products/woodenware/': squareUrl,
-  '/products/honey/': squareUrl,
-  '/products/woodenware/reversible-bottom-board/': squareUrl,
-  '/products/woodenware/deluxe-miller-hive-feeder/': squareUrl,
-  '/products/woodenware/deep-hive-body/': squareUrl,
-  '/products/woodenware/winter-candy-board/': squareUrl,
-  '/products/woodenware/standard-inner-cover/': squareUrl,
-  '/products/woodenware/deep-frames-black/': squareUrl,
-  '/products/woodenware/insulated-telescoping-outer-cover/': squareUrl,
-  '/products/woodenware/standard-medium-hive-body/': squareUrl,
-  '/products/woodenware/screened-bottom-board/': squareUrl,
-  '/products/woodenware/medium-frames-white/': squareUrl,
-  '/products/honey/1lb-honey/': squareUrl,
-  '/products/honey/2lb-honey/': squareUrl,
+  '/products/woodenware/': squareWoodenwareUrl,
+  '/products/honey/': squareHoneyUrl,
+  '/products/woodenware/reversible-bottom-board/': squareWoodenwareUrl,
+  '/products/woodenware/deluxe-miller-hive-feeder/': squareWoodenwareUrl,
+  '/products/woodenware/deep-hive-body/': squareWoodenwareUrl,
+  '/products/woodenware/winter-candy-board/': squareWoodenwareUrl,
+  '/products/woodenware/standard-inner-cover/': squareWoodenwareUrl,
+  '/products/woodenware/deep-frames-black/': squareWoodenwareUrl,
+  '/products/woodenware/insulated-telescoping-outer-cover/': squareWoodenwareUrl,
+  '/products/woodenware/standard-medium-hive-body/': squareWoodenwareUrl,
+  '/products/woodenware/screened-bottom-board/': squareWoodenwareUrl,
+  '/products/woodenware/medium-frames-white/': squareWoodenwareUrl,
+  '/products/honey/1lb-honey/': squareHoneyUrl,
+  '/products/honey/2lb-honey/': squareHoneyUrl,
 };
 
 const excludedSitemapPaths = new Set([
