@@ -3,7 +3,8 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
-const { title = "Laurieville Farms", description } = Astro.props;
+const { title = "Laurieville Farms", description, noindex = false } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <html lang="en">
@@ -21,12 +22,14 @@ const { title = "Laurieville Farms", description } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonicalURL} />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Laurieville Farms",
-        "image": "https://laurievillefarms.com/images/logo.png",
+        "image": "https://laurievillefarms.com/logo.svg",
         "@id": "https://laurievillefarms.com",
         "url": "https://laurievillefarms.com",
         "telephone": "+18104746639",
@@ -46,6 +49,7 @@ const { title = "Laurieville Farms", description } = Astro.props;
         "publicAccess": false,
         "description": "Michigan-based apiary specializing in raw honey, beeswax candles, and custom beekeeping woodenware. All visits are by appointment only.",
         "sameAs": [
+          "https://laurievillefarms.square.site/",
           "https://www.facebook.com/LaurievilleFarms",
           "https://www.instagram.com/laurievillefarms",
           "https://www.tiktok.com/@laurievillefarms",
