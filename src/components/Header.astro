@@ -1,16 +1,5 @@
 ---
 // src/components/Header.astro
-import catalogData from '../data/products.json';
-
-// Dynamically extract categories to perfectly sync the frontend navigation to the Master JSON
-const uniqueCategories = [...new Set(catalogData.products.map((p: any) => p.category))];
-
-// Fallback label maps for cleaner UI presentation of raw keys
-const categoryLabels: Record<string, string> = {
-  'honey': 'Honey & Sweets',
-  'candles': 'Beeswax & Candles',
-  'woodenware': 'Beekeeping Supplies'
-};
 ---
 <header class="site-header">
   <div class="header-container">
@@ -28,20 +17,7 @@ const categoryLabels: Record<string, string> = {
     <nav class="main-nav">
       <ul>
         <li><a href="/">Home</a></li>
-        <li class="has-dropdown">
-          <button class="dropdown-toggle" aria-expanded="false">
-            Products <span class="arrow">▼</span>
-          </button>
-          <ul class="dropdown-menu">
-            {uniqueCategories.map(cat => (
-              <li>
-                <a href={`/products/${cat}`}>
-                  {categoryLabels[cat] || cat.charAt(0).toUpperCase() + cat.slice(1)}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </li>
+        <li><a href="https://laurievillefarms.square.site/">Products</a></li>
         <li><a href="/info">About</a></li>
         <li><a href="/where-to-buy">Where to Buy</a></li>
         <li><a href="/calendar">Upcoming Events</a></li>
@@ -253,51 +229,18 @@ const categoryLabels: Record<string, string> = {
   const setupMenus = () => {
     const menuToggle = document.querySelector('.menu-toggle');
     const mainNav = document.querySelector('.main-nav');
-    const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
-    
+
     if (menuToggle && mainNav) {
       // Remove previously attached events if the script runs again (like on view transitions)
       const oldToggle = menuToggle.cloneNode(true) as HTMLButtonElement;
       menuToggle.parentNode?.replaceChild(oldToggle, menuToggle);
-      
+
       oldToggle.addEventListener('click', () => {
         const expanded = oldToggle.getAttribute('aria-expanded') === 'true';
         oldToggle.setAttribute('aria-expanded', String(!expanded));
         mainNav.classList.toggle('is-open');
       });
     }
-    
-    dropdownToggles.forEach(toggle => {
-      const oldBtn = toggle.cloneNode(true) as HTMLButtonElement;
-      toggle.parentNode?.replaceChild(oldBtn, toggle);
-      
-      oldBtn.addEventListener('click', (e) => {
-        const parent = oldBtn.closest('.has-dropdown');
-        const expanded = oldBtn.getAttribute('aria-expanded') === 'true';
-        
-        document.querySelectorAll('.has-dropdown.is-open').forEach(openParent => {
-          if (openParent !== parent) {
-            openParent.classList.remove('is-open');
-            const openToggle = openParent.querySelector('.dropdown-toggle');
-            if(openToggle) openToggle.setAttribute('aria-expanded', 'false');
-          }
-        });
-
-        oldBtn.setAttribute('aria-expanded', String(!expanded));
-        if(parent) parent.classList.toggle('is-open');
-      });
-    });
-    
-    document.addEventListener('click', (e) => {
-      const target = e.target as HTMLElement;
-      if (!target.closest('.has-dropdown')) {
-        document.querySelectorAll('.has-dropdown.is-open').forEach(parent => {
-          parent.classList.remove('is-open');
-          const toggle = parent.querySelector('.dropdown-toggle');
-          if(toggle) toggle.setAttribute('aria-expanded', 'false');
-        });
-      }
-    });
   };
 
   setupMenus();

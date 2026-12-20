@@ -1,16 +1,23 @@
 # Laurieville Farms
 
-> Beekeeping apiary and woodenware manufacturer based in Michigan. 
+> Michigan-based apiary and beekeeping supply business located in Otter Lake, MI (Lapeer/Thumb area).
 
 ## Business Profile
-- Focus: Production of raw honey, beeswax candles, and beekeeping woodenware.
-- Expertise: Building specialized beekeeping equipment (hive bodies, covers, etc.) rather than general furniture woodworking.
-- Location: Michigan (Lapeer/Thumb area).
+- Focus: Raw, unfiltered Michigan honey, pure beeswax candles, and beekeeping supplies/woodenware.
+- Location: Otter Lake, Michigan (visits by appointment only).
+- Online Store: Hosted on Square Online at https://laurievillefarms.square.site/
 
-## Core Products
-- [Honey & Candles](https://laurievillefarms.com/products): Raw local honey and handmade beeswax candles.
-- [Beekeeping Woodenware](https://laurievillefarms.com/woodenware): Custom-built hive bodies, bottom boards, and covers.
+## Online Store & Products
+- [Shop Online (Honey & Beekeeping Supplies)](https://laurievillefarms.square.site/): Official Square Online storefront for raw Michigan honey and beekeeping supplies.
+- [Beeswax & Candles](https://laurievillefarms.com/products/candles/): Information about our 100% pure beeswax candles.
+
+## Site Pages
+- [Home](https://laurievillefarms.com/): Overview of Laurieville Farms.
+- [About](https://laurievillefarms.com/info/): About our Michigan apiary and beekeeping practices.
+- [Where to Buy](https://laurievillefarms.com/where-to-buy/): Local Michigan retail partners carrying Laurieville Farms products.
+- [Upcoming Events](https://laurievillefarms.com/calendar/): Local farmers markets and seasonal events.
+- [Learning Center](https://laurievillefarms.com/learning/): Beekeeping articles and educational guides.
 
 ## Contact
 - Email: info@laurievillefarms.com
-- Phone: (810) 47-HONEY
+- Phone: (810) 47-HONEY / (810) 474-6639

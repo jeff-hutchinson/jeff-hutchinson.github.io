@@ -10,6 +10,11 @@ const categoryLabels: Record<string, string> = {
   'candles': 'Beeswax & Candles',
   'woodenware': 'Beekeeping Supplies'
 };
+
+const categoryUrls: Record<string, string> = {
+  'honey': 'https://laurievillefarms.square.site/shop/honey/W7XJ6ANVQQLBF4KMLZMWARF4',
+  'woodenware': 'https://laurievillefarms.square.site/shop/woodenware/ZA3PM33XWHWGL72MYEZYU3JL'
+};
 ---
 <footer class="site-footer">
   <div class="footer-container">
@@ -29,7 +34,7 @@ const categoryLabels: Record<string, string> = {
       <ul>
         <li><a href="/">Home</a></li>
         {uniqueCategories.map(cat => (
-          <li><a href={`/products/${cat}`}>{categoryLabels[cat] || cat.charAt(0).toUpperCase() + cat.slice(1)}</a></li>
+          <li><a href={categoryUrls[cat] || `/products/${cat}`}>{categoryLabels[cat] || cat.charAt(0).toUpperCase() + cat.slice(1)}</a></li>
         ))}
         <li><a href="/where-to-buy">Where to Buy</a></li>
         <li><a href="/calendar">Upcoming Events</a></li>
